@@ -1,5 +1,5 @@
 "use client";
-src/components/loyerclair/dashboard-mockup.tsx
+
 import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowDownRight, ArrowUpRight, Check, Clock, Users } from "lucide-react";
