@@ -1,18 +1,12 @@
-Publication de la vitrine LoyerClair (sans changement FedaPay)
+LOYERCLAIR — FICHIERS POUR TERMINER LA MISE À JOUR
 
-Ce dossier contient uniquement les 3 fichiers d'affichage modifiés :
-- src/app/globals.css
-- src/components/loyerclair/landing-premium.tsx
-- src/components/loyerclair/animated-amount.tsx
+Ce ZIP contient les 4 fichiers manquants/corrigés, avec leurs chemins exacts.
 
-Aucun prix n'est ajouté en dur. Aucun fichier FedaPay, mot de passe ou clé secrète n'est inclus.
+À téléverser dans le dépôt GitHub Justin, branche main :
+- src/components/loyerclair/dashboard-mockup.tsx (ajouter)
+- src/components/loyerclair/landing-premium.tsx (remplacer la version existante)
+- src/app/page.tsx (remplacer la version existante)
+- src/lib/data/public-plans.ts (ajouter dans le dossier data)
 
-Étapes simples avec GitHub Desktop :
-1. Révoque d'abord le jeton GitHub que tu as collé dans le chat. Ne le réutilise pas et ne colle pas un nouveau jeton ici.
-2. Télécharge et décompresse l'archive directement dans le dossier local du projet Justin, en acceptant le remplacement de ces 3 fichiers.
-3. Ouvre GitHub Desktop et vérifie que seuls ces 3 fichiers d'interface sont listés comme modifiés. N'inclus pas les fichiers FedaPay.
-4. Écris le résumé « Mise à jour vitrine et affichage mobile », puis clique « Commit to main ».
-5. Clique « Push origin ». Vercel devrait alors lancer automatiquement un nouveau déploiement.
-6. Une fois le déploiement terminé, le lien public sera https://loyerclair.vercel.app. Je peux ensuite vérifier que la nouvelle section tarifs s'y affiche.
-
-Si tu n'as pas GitHub Desktop installé, ne colle pas de clé d'accès dans le chat : demande-moi et je te guiderai étape par étape avec l'outil disponible sur ton ordinateur.
+IMPORTANT : ne téléverse pas le ZIP lui-même comme fichier source. Décompresse-le d’abord ; GitHub doit recevoir les fichiers individuels aux chemins ci-dessus.
+Les fichiers globals.css et animated-amount.tsx sont déjà présents sur GitHub.
