@@ -32,7 +32,7 @@ import {
 import { DashboardMockup } from "./dashboard-mockup";
 import { AnimatedAmount } from "./animated-amount";
 import { formatFCFA } from "@/lib/utils";
-import type { PlanView } from "@/lib/data/plans";
+import type { PlanView } from "@/lib/data/public-plans";
 
 /**
  * LoyerClair — Landing premium (vitrine SaaS défilante).
