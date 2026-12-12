@@ -325,7 +325,7 @@ export function InteractiveWorkspace({
     dashboard;
 
   return (
-    <div className="mx-auto max-w-[520px] px-4 pb-32 pt-4">
+    <div className="lc-workspace mx-auto w-full max-w-6xl px-4 pb-32 pt-4 sm:px-6 lg:px-8">
       <ConfettiBurst active={confetti} />
 
       {/* Toast flottant */}
@@ -366,10 +366,10 @@ export function InteractiveWorkspace({
           {/* Carte Hero Émeraude + Halo Or */}
           <div className="hero-gradient relative overflow-hidden rounded-[28px] p-6">
             <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-acc/35 blur-md" />
-            <h2 className="font-display text-2xl font-extrabold">
-              Bonjour {landlord.full_name.split(" ")[0]} 👋
+            <h2 className="font-display text-2xl font-extrabold leading-tight sm:text-3xl">
+              <TypewriterLoop segments={[{ text: `Bonjour ${landlord.full_name.split(" ")[0]} — ` }, { text: "vos loyers du mois", className: "text-[#c5f376]" }]} typeSpeedMs={52} deleteSpeedMs={26} holdCompleteMs={3200} holdEmptyMs={450} cursorClassName="text-[#c5f376]" />
             </h2>
-            <p className="mt-1 text-sm opacity-90">
+            <p className="mt-2 text-sm opacity-90">
               {dashboard.period_label} · {stats.tenants_count} locataires
             </p>
             <div className="mt-4 font-display text-3xl font-extrabold">
