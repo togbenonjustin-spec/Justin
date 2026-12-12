@@ -1,0 +1,11 @@
+LOYERCLAIR — VERSION FONDÉE SUR LE HTML FOURNI
+
+La page d’accueil affiche directement le fichier LoyerClair-premium.html fourni, avec sa mise en page, ses tailles de texte, ses animations, ses scripts et ses images intégrées. Les seuls changements faits dans ce HTML sont les liens des boutons pour qu’ils ouvrent les pages existantes de l’application (connexion et vérification de quittance).
+
+Le tableau de bord garde ses fonctions. Son thème est accordé au vert profond et au lime; le titre de bienvenue est animé.
+
+FICHIERS
+Les fichiers sont rangés avec leurs chemins exacts. Ils remplacent ou créent les mêmes chemins dans le dépôt. Ne téléverse pas le ZIP entier comme un seul fichier de code.
+
+VÉRIFICATION
+`npm run typecheck` et `npm run build` ont réussi. Le site publié n’a pas encore été modifié : cette archive contient le travail prêt à intégrer.
