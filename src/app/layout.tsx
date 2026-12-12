@@ -1,13 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Plus_Jakarta_Sans } from "next/font/google";
+import { DM_Sans, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { AppProviders } from "@/components/loyerclair/providers";
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
+const dmSans = DM_Sans({ subsets: ["latin"], weight: ["400", "500", "700", "800"], variable: "--font-dm-sans", display: "swap" });
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -17,9 +13,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "LoyerClair — Collecte de loyers par Mobile Money au Bénin",
+  title: "LoyerClair — La gestion locative, en toute clarté",
   description:
-    "Encaissez vos loyers par MTN MoMo, Moov Money et Celtiis Cash au Bénin. Chaque paiement génère un reçu officiel vérifiable par QR Code envoyé sur WhatsApp.",
+    "Suivez vos biens, vos locataires et vos loyers dans un espace clair. Paiements Mobile Money, relances et quittances numériques au Bénin.",
   manifest: "/manifest.json",
   icons: {
     icon: "/icon.svg",
@@ -28,7 +24,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0B6B4F",
+  themeColor: "#0c302d",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
@@ -40,9 +36,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr" suppressHydrationWarning>
+    <html lang="fr" data-theme="dark" suppressHydrationWarning>
       <body
-        className={`${inter.variable} ${jakarta.variable} font-sans antialiased`}
+        className={`${dmSans.variable} ${jakarta.variable} font-sans antialiased`}
       >
         <AppProviders>{children}</AppProviders>
       </body>
